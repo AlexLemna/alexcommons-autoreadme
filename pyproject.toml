@@ -20,7 +20,7 @@ repository = "https://github.com/AlexLemna/alexcommons-autoreadme"
 # when you run your PEP517/518 frontend ('build', in our case, but could
 # also be 'flit', 'pdm', etc.). This is *not* the same as what's I've put
 # in `requirements-publish.txt`. That file covers the frontend
-requires = ["setuptools >= 61.0", "setuptools_scm[toml] >= 6.2"]
+requires = ["setuptools >= 61.0", "setuptools_scm[toml] >= 9.2.2"]
 build-backend = "setuptools.build_meta"
 
 
