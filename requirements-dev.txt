@@ -7,5 +7,5 @@ packaging # TESTING: used during tests to make sure our version numbers match th
 pre-commit # GENERAL: when I commit/push to git, runs some helper scripts
 pytest >= 6.0.0 # TESTING: for testing
 setuptools_scm[toml] >= 6.2 # Lets us see a more accurate 'git describe'-ish version if it looks like we're in a development environment
-tox >= 3.25.1 # TESTING: lets us run PyTest across a bunch of different Python versions
+tox >= 4.30.3 # TESTING: lets us run PyTest across a bunch of different Python versions
 tox-wheel >= 0.7 # TESTING: lets us run PyTest against wheels as well as sdists
